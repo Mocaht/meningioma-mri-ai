@@ -57,7 +57,6 @@ meningioma-mri-ai/
   ...
 ```
 
-İleride GitHub Releases veya Hugging Face üzerinden indirme linki eklenebilir.
 
 ## Kullanım
 
@@ -115,24 +114,6 @@ meningioma-mri-ai/
 | SimpleITK, nibabel, pydicom | Tıbbi görüntü okuma/yazma |
 | ANTsPy, antspynet | Kayıt (registration) ve skull stripping |
 
-## GitHub'a yükleme
-
-```powershell
-cd meningioma-mri-ai
-git init
-git add .
-git commit -m "Add MRI preprocessing pipeline and Attention U-Net segmentation"
-git branch -M main
-git remote add origin https://github.com/KULLANICI_ADIN/meningioma-mri-ai.git
-git push -u origin main
-```
-
-Önce GitHub'da **boş bir repo** oluştur (README ile başlatma).
-
 ## Sorumluluk reddi
 
 Bu yazılım tıbbi cihaz değildir. Tanı veya tedavi kararı için kullanılmamalıdır. Gerçek hasta verisi bu repoya eklenmemelidir.
-
-## Lisans
-
-Kod sahibi: [Adını ekle]. Kullanım koşullarını belirlemek için bir `LICENSE` dosyası eklemen önerilir (ör. MIT).

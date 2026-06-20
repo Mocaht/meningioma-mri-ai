@@ -115,24 +115,6 @@ meningioma-mri-ai/
 | SimpleITK, nibabel, pydicom | Medical image I/O |
 | ANTsPy, antspynet | Registration and skull stripping |
 
-## Publishing to GitHub
-
-```powershell
-cd meningioma-mri-ai
-git init
-git add .
-git commit -m "Add MRI preprocessing pipeline and Attention U-Net segmentation"
-git branch -M main
-git remote add origin https://github.com/YOUR_USERNAME/meningioma-mri-ai.git
-git push -u origin main
-```
-
-Create an **empty repo** on GitHub first (do not initialize with a README).
-
 ## Disclaimer
 
 This software is not a medical device. It must not be used for diagnosis or treatment decisions. Real patient data must never be added to this repository.
-
-## License
-
-Author: [Add your name]. Consider adding a `LICENSE` file (e.g. MIT) to specify terms of use.
