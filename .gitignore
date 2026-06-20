@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+*.egg-info/
+dist/
+build/
+
+# Model weights (too large for GitHub — use Releases or external link)
+*.pth
+*.pt
+
+# Runtime / medical data — NEVER commit
+patient_data/
+outputs/
+preprocessed/
+temp_uploads/
+tpl_cache/
+*.dcm
+*.nii
+*.nii.gz
+*.zip
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db

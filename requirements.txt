@@ -1,0 +1,18 @@
+# Deep learning
+torch
+monai
+
+# Medical imaging I/O
+nibabel
+pydicom
+SimpleITK
+dicom2nifti
+
+# Preprocessing (registration + skull stripping)
+antspyx
+antspynet
+tensorflow
+
+# Utilities
+numpy
+scipy
